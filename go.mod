@@ -3,7 +3,7 @@ module github.com/hashi-at-home/minecraft-controller
 go 1.26.0
 
 require (
-	github.com/charmbracelet/log v1.0.0
+	github.com/charmbracelet/log v1.0.1
 	github.com/digitalocean/godo v1.247.0
 	github.com/gin-gonic/gin v1.12.0
 	github.com/stretchr/testify v1.12.1
