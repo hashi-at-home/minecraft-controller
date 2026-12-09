@@ -121,6 +121,8 @@ github.com/digitalocean/godo v1.250.0 h1:sEQOwi5WxBe2F3jvte+L112e55VZoEqOWZa+qtG
 github.com/digitalocean/godo v1.250.0/go.mod h1:xQsWpVCCbkDrWisHA72hPzPlnC+4W5w/McZY5ij9uvU=
 github.com/digitalocean/godo v1.252.0 h1:/CcjSBUS2ZH5mM6eMOAfaCsdOGXzd4Hy6gZCNSjzqbo=
 github.com/digitalocean/godo v1.252.0/go.mod h1:xQsWpVCCbkDrWisHA72hPzPlnC+4W5w/McZY5ij9uvU=
+github.com/digitalocean/godo v1.253.0 h1:awfduCq6ZvqlQopqwaH++VgUM3VOx53pUgP5OsNSJU8=
+github.com/digitalocean/godo v1.253.0/go.mod h1:xQsWpVCCbkDrWisHA72hPzPlnC+4W5w/McZY5ij9uvU=
 github.com/distribution/reference v0.6.0 h1:0IXCQ5g4/QMHHkarYzh5l+u8T3t73zM5QvfrDyIgxBk=
 github.com/distribution/reference v0.6.0/go.mod h1:BbU0aIcezP1/5jX/8MP0YiH4SdvB5Y4f/wlDRiLyi3E=
 github.com/docker/go-connections v0.6.0 h1:LlMG9azAe1TqfR7sO+NJttz1gy6KO7VJBh+pMmjSD94=
