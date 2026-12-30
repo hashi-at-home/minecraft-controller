@@ -7,7 +7,7 @@ require (
 	github.com/digitalocean/godo v1.260.0
 	github.com/gin-gonic/gin v1.13.0
 	github.com/stretchr/testify v1.12.1
-	github.com/tavsec/gin-healthcheck v1.7.20
+	github.com/tavsec/gin-healthcheck v1.7.21
 )
 
 require (
@@ -56,7 +56,7 @@ require (
 	github.com/quic-go/qpack v0.6.0 // indirect
 	github.com/quic-go/quic-go v0.60.0 // indirect
 	github.com/rabbitmq/amqp091-go v1.17.0 // indirect
-	github.com/redis/go-redis/v9 v9.23.0 // indirect
+	github.com/redis/go-redis/v9 v9.24.1 // indirect
 	github.com/rivo/uniseg v0.4.7 // indirect
 	github.com/rogpeppe/go-internal v1.13.1 // indirect
 	github.com/twitchyliquid64/golang-asm v0.15.1 // indirect
